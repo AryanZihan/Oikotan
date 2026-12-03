@@ -20,13 +20,13 @@
         </a>
 
         <div class="nav-links">
-            <a href="#how-it-works">How it works</a>
-            <a href="#businesses">For Businesses</a>
-            <a href="#buyers">For Buyers</a>
+            <a href="#dashboard">Dashboard</a>
+            <a href="#opportunities">Opportunities</a>
+            <a href="#network">Network</a>
         </div>
 
-        <button class="nav-button">
-            Get Started
+        <button class="nav-button" id="profileButton">
+            My Account
         </button>
 
     </nav>
@@ -49,16 +49,16 @@
                 </h1>
 
                 <p>
-                    Oikotan connects the unused capacity of small businesses
-                    so they can work together, take on bigger opportunities,
+                    Oikotan connects businesses with unused capacity
+                    so they can collaborate, take on larger opportunities,
                     and grow beyond their individual limits.
                 </p>
 
                 <div class="hero-actions">
 
-                    <button class="primary-button">
-                        Build your network
-                    </button>
+                    <a href="#dashboard" class="primary-button">
+                        Explore platform
+                    </a>
 
                     <a href="#how-it-works" class="secondary-button">
                         See how it works →
@@ -110,56 +110,239 @@
         </section>
 
 
-        <section class="problem" id="businesses">
+        <section class="dashboard" id="dashboard">
 
-            <div class="section-label">
-                THE PROBLEM
+            <div class="section-heading">
+
+                <div>
+                    <div class="section-label">
+                        PLATFORM OVERVIEW
+                    </div>
+
+                    <h2>
+                        Your business network,
+                        at a glance.
+                    </h2>
+                </div>
+
+                <button class="primary-button">
+                    Post an opportunity
+                </button>
+
             </div>
 
-            <h2>
-                Big opportunities shouldn't
-                require a big factory.
-            </h2>
 
-            <p class="section-description">
-                Thousands of small businesses have skills, workers,
-                machines and production capacity — but individually,
-                they often can't take on large contracts.
-            </p>
+            <div class="dashboard-stats">
 
-            <div class="problem-grid">
-
-                <div class="stat-card">
-                    <span class="stat-number">01</span>
-
-                    <h3>Fragmented capacity</h3>
-
-                    <p>
-                        Production capability is scattered across
-                        countless small businesses.
-                    </p>
+                <div class="dashboard-stat">
+                    <span>ACTIVE OPPORTUNITIES</span>
+                    <strong>08</strong>
+                    <small>+3 this week</small>
                 </div>
 
-                <div class="stat-card">
-                    <span class="stat-number">02</span>
-
-                    <h3>Missed opportunities</h3>
-
-                    <p>
-                        Large buyers need scale that individual
-                        businesses struggle to provide.
-                    </p>
+                <div class="dashboard-stat">
+                    <span>CONNECTED BUSINESSES</span>
+                    <strong>42</strong>
+                    <small>Across 6 areas</small>
                 </div>
 
-                <div class="stat-card">
-                    <span class="stat-number">03</span>
+                <div class="dashboard-stat">
+                    <span>AVAILABLE CAPACITY</span>
+                    <strong>68%</strong>
+                    <small>Network-wide</small>
+                </div>
 
-                    <h3>Limited growth</h3>
+                <div class="dashboard-stat">
+                    <span>ORDERS COORDINATED</span>
+                    <strong>19</strong>
+                    <small>This month</small>
+                </div>
 
-                    <p>
-                        Small businesses remain small because
-                        the right opportunities are out of reach.
-                    </p>
+            </div>
+
+
+            <div class="dashboard-grid">
+
+                <div class="opportunity-panel" id="opportunities">
+
+                    <div class="panel-header">
+                        <div>
+                            <span class="panel-label">OPEN OPPORTUNITIES</span>
+                            <h3>Find work that fits your capacity</h3>
+                        </div>
+
+                        <div class="search-box">
+                            <input
+                                type="text"
+                                id="searchInput"
+                                placeholder="Search opportunities">
+                        </div>
+                    </div>
+
+
+                    <div class="opportunity-list" id="opportunityList">
+
+                        <div class="opportunity-card" data-name="School Uniform Production">
+
+                            <div class="opportunity-main">
+
+                                <div class="opportunity-icon">
+                                    SU
+                                </div>
+
+                                <div>
+                                    <span class="opportunity-category">
+                                        APPAREL
+                                    </span>
+
+                                    <h4>
+                                        School Uniform Production
+                                    </h4>
+
+                                    <p>
+                                        10,000 uniforms · 30 days
+                                    </p>
+                                </div>
+
+                            </div>
+
+                            <div class="opportunity-meta">
+                                <span>৳ 18L estimated</span>
+                                <span>12 businesses needed</span>
+                            </div>
+
+                        </div>
+
+
+                        <div class="opportunity-card" data-name="Corporate Polo Shirts">
+
+                            <div class="opportunity-main">
+
+                                <div class="opportunity-icon">
+                                    CP
+                                </div>
+
+                                <div>
+                                    <span class="opportunity-category">
+                                        APPAREL
+                                    </span>
+
+                                    <h4>
+                                        Corporate Polo Shirts
+                                    </h4>
+
+                                    <p>
+                                        5,000 units · 21 days
+                                    </p>
+                                </div>
+
+                            </div>
+
+                            <div class="opportunity-meta">
+                                <span>৳ 9.5L estimated</span>
+                                <span>7 businesses needed</span>
+                            </div>
+
+                        </div>
+
+
+                        <div class="opportunity-card" data-name="Restaurant Packaging">
+
+                            <div class="opportunity-main">
+
+                                <div class="opportunity-icon">
+                                    RP
+                                </div>
+
+                                <div>
+                                    <span class="opportunity-category">
+                                        PACKAGING
+                                    </span>
+
+                                    <h4>
+                                        Restaurant Packaging
+                                    </h4>
+
+                                    <p>
+                                        25,000 units · 18 days
+                                    </p>
+                                </div>
+
+                            </div>
+
+                            <div class="opportunity-meta">
+                                <span>৳ 6.8L estimated</span>
+                                <span>5 businesses needed</span>
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <div class="network-panel" id="network">
+
+                    <div class="panel-header">
+                        <div>
+                            <span class="panel-label">NETWORK</span>
+                            <h3>Connected capacity</h3>
+                        </div>
+                    </div>
+
+                    <div class="capacity-chart">
+
+                        <div class="capacity-row">
+                            <div>
+                                <span>Apparel</span>
+                                <strong>82%</strong>
+                            </div>
+
+                            <div class="progress">
+                                <div style="width: 82%;"></div>
+                            </div>
+                        </div>
+
+                        <div class="capacity-row">
+                            <div>
+                                <span>Packaging</span>
+                                <strong>64%</strong>
+                            </div>
+
+                            <div class="progress">
+                                <div style="width: 64%;"></div>
+                            </div>
+                        </div>
+
+                        <div class="capacity-row">
+                            <div>
+                                <span>Printing</span>
+                                <strong>51%</strong>
+                            </div>
+
+                            <div class="progress">
+                                <div style="width: 51%;"></div>
+                            </div>
+                        </div>
+
+                        <div class="capacity-row">
+                            <div>
+                                <span>Craft</span>
+                                <strong>38%</strong>
+                            </div>
+
+                            <div class="progress">
+                                <div style="width: 38%;"></div>
+                            </div>
+                        </div>
+
+                    </div>
+
+                    <button class="secondary-panel-button">
+                        View network →
+                    </button>
+
                 </div>
 
             </div>
@@ -174,8 +357,8 @@
             </div>
 
             <h2>
-                Turn scattered businesses
-                into one coordinated network.
+                From one impossible order
+                to one coordinated network.
             </h2>
 
             <div class="steps">
@@ -229,28 +412,28 @@
         </section>
 
 
-        <section class="preview" id="buyers">
+        <section class="preview">
 
             <div class="preview-content">
 
                 <div class="section-label">
-                    THE OIKOTAN PLATFORM
+                    BUILT FOR COLLABORATION
                 </div>
 
                 <h2>
-                    One place to discover,
-                    coordinate and grow.
+                    Capacity is everywhere.
+                    Coordination is the missing piece.
                 </h2>
 
                 <p>
-                    The Oikotan platform is being built to connect
-                    buyers with the right businesses and coordinate
-                    large-scale opportunities.
+                    Oikotan gives small businesses a way to discover
+                    opportunities, connect with compatible partners,
+                    and turn unused capacity into real business.
                 </p>
 
-                <button class="primary-button">
-                    Platform coming soon
-                </button>
+                <a href="#dashboard" class="primary-button">
+                    Explore opportunities
+                </a>
 
             </div>
 
