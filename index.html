@@ -1,469 +1,574 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-    <title>Oikotan — Small Businesses. One Big Force.</title>
-
+    <title>Oikotan: Many Businesses. One Force.</title>
     <link rel="stylesheet" href="style.css">
 </head>
-
 <body>
 
-    <nav class="navbar">
+    <div id="toast-container"></div>
 
-        <a href="#" class="brand">
-            <img src="assets/Secondary.png" alt="Oikotan Logo">
+    <nav class="navbar">
+        <a href="#home" class="brand">
+            <img src="assets/Secondary.png" alt="Oikotan">
             <span>Oikotan</span>
         </a>
 
         <div class="nav-links">
-            <a href="#dashboard">Dashboard</a>
+            <a href="#how-it-works">How it works</a>
             <a href="#opportunities">Opportunities</a>
             <a href="#network">Network</a>
         </div>
 
-        <button class="nav-button" id="profileButton">
-            My Account
-        </button>
+        <div class="nav-actions">
+            <button class="nav-role buyer-nav" data-view="buyer">For Buyers</button>
+            <button class="nav-role business-nav" data-view="business">For Businesses</button>
+            <button class="nav-dashboard" data-view="dashboard">Dashboard</button>
+        </div>
 
+        <button class="mobile-menu" id="mobile-menu">☰</button>
     </nav>
 
+    <div class="mobile-nav" id="mobile-nav">
+        <a href="#how-it-works">How it works</a>
+        <a href="#opportunities">Opportunities</a>
+        <a href="#network">Network</a>
+        <button data-view="buyer">For Buyers</button>
+        <button data-view="business">For Businesses</button>
+        <button data-view="dashboard">Dashboard</button>
+    </div>
 
     <main>
 
-        <section class="hero">
-
+        <section class="hero" id="home">
             <div class="hero-content">
-
                 <div class="eyebrow">
-                    <span class="status-dot"></span>
-                    Bangladesh's collaborative business network
+                    <span></span>
+                    Bangladesh's collaborative production network
                 </div>
 
                 <h1>
-                    Small businesses.
-                    <span>One big force.</span>
+                    Many businesses.
+                    <strong>One force.</strong>
                 </h1>
 
                 <p>
-                    Oikotan connects businesses with unused capacity
-                    so they can collaborate, take on larger opportunities,
-                    and grow beyond their individual limits.
+                    Oikotan connects the unused capacity of small businesses
+                    so they can collectively take on orders that would be
+                    impossible to fulfill alone.
                 </p>
 
                 <div class="hero-actions">
-
-                    <a href="#dashboard" class="primary-button">
-                        Explore platform
-                    </a>
-
-                    <a href="#how-it-works" class="secondary-button">
-                        See how it works →
-                    </a>
-
-                </div>
-
-            </div>
-
-
-            <div class="hero-visual">
-
-                <div class="network-card">
-
-                    <div class="network-header">
-                        <span>OIKOTAN NETWORK</span>
-                        <span class="live">● LIVE</span>
-                    </div>
-
-                    <div class="network-map">
-
-                        <div class="node node-1">SME</div>
-                        <div class="node node-2">SME</div>
-                        <div class="node node-3">SME</div>
-                        <div class="node node-4">SME</div>
-                        <div class="node node-5">SME</div>
-
-                        <div class="center-node">
-                            <img src="assets/Secondary.png" alt="">
-                        </div>
-
-                        <div class="connection connection-1"></div>
-                        <div class="connection connection-2"></div>
-                        <div class="connection connection-3"></div>
-                        <div class="connection connection-4"></div>
-                        <div class="connection connection-5"></div>
-
-                    </div>
-
-                    <div class="network-footer">
-                        <span>Connected capacity</span>
-                        <strong>12 businesses</strong>
-                    </div>
-
-                </div>
-
-            </div>
-
-        </section>
-
-
-        <section class="dashboard" id="dashboard">
-
-            <div class="section-heading">
-
-                <div>
-                    <div class="section-label">
-                        PLATFORM OVERVIEW
-                    </div>
-
-                    <h2>
-                        Your business network,
-                        at a glance.
-                    </h2>
-                </div>
-
-                <button class="primary-button">
-                    Post an opportunity
-                </button>
-
-            </div>
-
-
-            <div class="dashboard-stats">
-
-                <div class="dashboard-stat">
-                    <span>ACTIVE OPPORTUNITIES</span>
-                    <strong>08</strong>
-                    <small>+3 this week</small>
-                </div>
-
-                <div class="dashboard-stat">
-                    <span>CONNECTED BUSINESSES</span>
-                    <strong>42</strong>
-                    <small>Across 6 areas</small>
-                </div>
-
-                <div class="dashboard-stat">
-                    <span>AVAILABLE CAPACITY</span>
-                    <strong>68%</strong>
-                    <small>Network-wide</small>
-                </div>
-
-                <div class="dashboard-stat">
-                    <span>ORDERS COORDINATED</span>
-                    <strong>19</strong>
-                    <small>This month</small>
-                </div>
-
-            </div>
-
-
-            <div class="dashboard-grid">
-
-                <div class="opportunity-panel" id="opportunities">
-
-                    <div class="panel-header">
-                        <div>
-                            <span class="panel-label">OPEN OPPORTUNITIES</span>
-                            <h3>Find work that fits your capacity</h3>
-                        </div>
-
-                        <div class="search-box">
-                            <input
-                                type="text"
-                                id="searchInput"
-                                placeholder="Search opportunities">
-                        </div>
-                    </div>
-
-
-                    <div class="opportunity-list" id="opportunityList">
-
-                        <div class="opportunity-card" data-name="School Uniform Production">
-
-                            <div class="opportunity-main">
-
-                                <div class="opportunity-icon">
-                                    SU
-                                </div>
-
-                                <div>
-                                    <span class="opportunity-category">
-                                        APPAREL
-                                    </span>
-
-                                    <h4>
-                                        School Uniform Production
-                                    </h4>
-
-                                    <p>
-                                        10,000 uniforms · 30 days
-                                    </p>
-                                </div>
-
-                            </div>
-
-                            <div class="opportunity-meta">
-                                <span>৳ 18L estimated</span>
-                                <span>12 businesses needed</span>
-                            </div>
-
-                        </div>
-
-
-                        <div class="opportunity-card" data-name="Corporate Polo Shirts">
-
-                            <div class="opportunity-main">
-
-                                <div class="opportunity-icon">
-                                    CP
-                                </div>
-
-                                <div>
-                                    <span class="opportunity-category">
-                                        APPAREL
-                                    </span>
-
-                                    <h4>
-                                        Corporate Polo Shirts
-                                    </h4>
-
-                                    <p>
-                                        5,000 units · 21 days
-                                    </p>
-                                </div>
-
-                            </div>
-
-                            <div class="opportunity-meta">
-                                <span>৳ 9.5L estimated</span>
-                                <span>7 businesses needed</span>
-                            </div>
-
-                        </div>
-
-
-                        <div class="opportunity-card" data-name="Restaurant Packaging">
-
-                            <div class="opportunity-main">
-
-                                <div class="opportunity-icon">
-                                    RP
-                                </div>
-
-                                <div>
-                                    <span class="opportunity-category">
-                                        PACKAGING
-                                    </span>
-
-                                    <h4>
-                                        Restaurant Packaging
-                                    </h4>
-
-                                    <p>
-                                        25,000 units · 18 days
-                                    </p>
-                                </div>
-
-                            </div>
-
-                            <div class="opportunity-meta">
-                                <span>৳ 6.8L estimated</span>
-                                <span>5 businesses needed</span>
-                            </div>
-
-                        </div>
-
-                    </div>
-
-                </div>
-
-
-                <div class="network-panel" id="network">
-
-                    <div class="panel-header">
-                        <div>
-                            <span class="panel-label">NETWORK</span>
-                            <h3>Connected capacity</h3>
-                        </div>
-                    </div>
-
-                    <div class="capacity-chart">
-
-                        <div class="capacity-row">
-                            <div>
-                                <span>Apparel</span>
-                                <strong>82%</strong>
-                            </div>
-
-                            <div class="progress">
-                                <div style="width: 82%;"></div>
-                            </div>
-                        </div>
-
-                        <div class="capacity-row">
-                            <div>
-                                <span>Packaging</span>
-                                <strong>64%</strong>
-                            </div>
-
-                            <div class="progress">
-                                <div style="width: 64%;"></div>
-                            </div>
-                        </div>
-
-                        <div class="capacity-row">
-                            <div>
-                                <span>Printing</span>
-                                <strong>51%</strong>
-                            </div>
-
-                            <div class="progress">
-                                <div style="width: 51%;"></div>
-                            </div>
-                        </div>
-
-                        <div class="capacity-row">
-                            <div>
-                                <span>Craft</span>
-                                <strong>38%</strong>
-                            </div>
-
-                            <div class="progress">
-                                <div style="width: 38%;"></div>
-                            </div>
-                        </div>
-
-                    </div>
-
-                    <button class="secondary-panel-button">
-                        View network →
+                    <button class="primary-button large" data-view="buyer">
+                        Post an opportunity
+                        <span>→</span>
                     </button>
 
+                    <button class="ghost-button large" data-view="business">
+                        Join the network
+                    </button>
                 </div>
 
+                <div class="hero-proof">
+                    <div>
+                        <strong>1</strong>
+                        <span>Network</span>
+                    </div>
+                    <div>
+                        <strong>∞</strong>
+                        <span>Possibilities</span>
+                    </div>
+                    <div>
+                        <strong>24/7</strong>
+                        <span>Coordination</span>
+                    </div>
+                </div>
             </div>
 
+            <div class="hero-visual">
+                <div class="network-card">
+                    <div class="network-top">
+                        <span>LIVE NETWORK</span>
+                        <span class="live-indicator"><i></i> ACTIVE</span>
+                    </div>
+
+                    <div class="network-stage">
+                        <div class="network-lines">
+                            <span></span>
+                            <span></span>
+                            <span></span>
+                            <span></span>
+                            <span></span>
+                            <span></span>
+                        </div>
+
+                        <div class="network-node n1">S1</div>
+                        <div class="network-node n2">S2</div>
+                        <div class="network-node n3">S3</div>
+                        <div class="network-node n4">S4</div>
+                        <div class="network-node n5">S5</div>
+                        <div class="network-node n6">S6</div>
+
+                        <div class="network-core">
+                            <img src="assets/Secondary.png" alt="">
+                        </div>
+                    </div>
+
+                    <div class="network-bottom">
+                        <div>
+                            <span>Connected SMEs</span>
+                            <strong id="network-count">128</strong>
+                        </div>
+                        <div>
+                            <span>Available capacity</span>
+                            <strong id="network-capacity">84%</strong>
+                        </div>
+                    </div>
+                </div>
+            </div>
         </section>
 
-
-        <section class="how-it-works" id="how-it-works">
-
-            <div class="section-label">
-                HOW OIKOTAN WORKS
-            </div>
-
-            <h2>
-                From one impossible order
-                to one coordinated network.
-            </h2>
-
-            <div class="steps">
-
-                <div class="step">
-                    <span>01</span>
-
-                    <h3>Post an opportunity</h3>
-
-                    <p>
-                        A buyer submits an order that requires
-                        more capacity than one business can provide.
-                    </p>
-                </div>
-
-                <div class="step">
-                    <span>02</span>
-
-                    <h3>Find the right businesses</h3>
-
-                    <p>
-                        Oikotan identifies businesses with the
-                        right skills, capacity and location.
-                    </p>
-                </div>
-
-                <div class="step">
-                    <span>03</span>
-
-                    <h3>Build the coalition</h3>
-
-                    <p>
-                        Businesses are combined into a coordinated
-                        production network.
-                    </p>
-                </div>
-
-                <div class="step">
-                    <span>04</span>
-
-                    <h3>Deliver together</h3>
-
-                    <p>
-                        Work is distributed and monitored so the
-                        entire order moves as one.
-                    </p>
-                </div>
-
-            </div>
-
-        </section>
-
-
-        <section class="preview">
-
-            <div class="preview-content">
-
-                <div class="section-label">
-                    BUILT FOR COLLABORATION
-                </div>
-
-                <h2>
-                    Capacity is everywhere.
-                    Coordination is the missing piece.
-                </h2>
-
+        <section class="problem-section">
+            <div class="section-heading">
+                <span class="section-tag">THE PROBLEM</span>
+                <h2>Big opportunities shouldn't require a big factory.</h2>
                 <p>
-                    Oikotan gives small businesses a way to discover
-                    opportunities, connect with compatible partners,
-                    and turn unused capacity into real business.
+                    Bangladesh has thousands of capable small businesses.
+                    The problem is that their capacity is fragmented.
+                </p>
+            </div>
+
+            <div class="problem-grid">
+                <article>
+                    <div class="card-number">01</div>
+                    <h3>Fragmented capacity</h3>
+                    <p>
+                        Workers, machines and production capability exist
+                        across thousands of independent businesses.
+                    </p>
+                </article>
+
+                <article>
+                    <div class="card-number">02</div>
+                    <h3>Missed contracts</h3>
+                    <p>
+                        Large buyers often need volumes that individual
+                        workshops simply cannot handle.
+                    </p>
+                </article>
+
+                <article>
+                    <div class="card-number">03</div>
+                    <h3>Limited growth</h3>
+                    <p>
+                        Small businesses lose opportunities not because
+                        they lack skill, but because they lack scale.
+                    </p>
+                </article>
+            </div>
+        </section>
+
+        <section class="how-section" id="how-it-works">
+            <div class="section-heading">
+                <span class="section-tag">HOW IT WORKS</span>
+                <h2>One order. Multiple businesses. One coordinated delivery.</h2>
+            </div>
+
+            <div class="workflow">
+                <div class="workflow-line"></div>
+
+                <article class="workflow-step">
+                    <span>01</span>
+                    <div class="workflow-icon">↗</div>
+                    <h3>Post</h3>
+                    <p>Buyer submits the order, quantity, deadline and requirements.</p>
+                </article>
+
+                <article class="workflow-step">
+                    <span>02</span>
+                    <div class="workflow-icon">⌁</div>
+                    <h3>Match</h3>
+                    <p>AI evaluates businesses by capacity, capability, location and risk.</p>
+                </article>
+
+                <article class="workflow-step">
+                    <span>03</span>
+                    <div class="workflow-icon">◈</div>
+                    <h3>Coordinate</h3>
+                    <p>Oikotan creates a virtual production network and distributes the work.</p>
+                </article>
+
+                <article class="workflow-step">
+                    <span>04</span>
+                    <div class="workflow-icon">✓</div>
+                    <h3>Deliver</h3>
+                    <p>Progress is monitored and the network adapts when circumstances change.</p>
+                </article>
+            </div>
+        </section>
+
+        <section class="opportunity-section" id="opportunities">
+            <div class="section-heading inline-heading">
+                <div>
+                    <span class="section-tag">LIVE OPPORTUNITIES</span>
+                    <h2>Work that needs a network.</h2>
+                </div>
+                <button class="ghost-button" data-view="business">View all opportunities →</button>
+            </div>
+
+            <div class="opportunity-grid" id="opportunity-preview"></div>
+        </section>
+
+        <section class="network-section" id="network">
+            <div class="network-intro">
+                <span class="section-tag">THE NETWORK</span>
+                <h2>Capacity becomes powerful when it connects.</h2>
+                <p>
+                    Oikotan doesn't replace small businesses. It makes their
+                    combined capacity discoverable, allocatable and reliable.
                 </p>
 
-                <a href="#dashboard" class="primary-button">
-                    Explore opportunities
-                </a>
-
+                <button class="primary-button" data-view="business">
+                    Explore the network →
+                </button>
             </div>
 
+            <div class="capacity-panel">
+                <div class="capacity-header">
+                    <span>NETWORK CAPACITY</span>
+                    <strong>THIS MONTH</strong>
+                </div>
+
+                <div class="capacity-total">
+                    <strong>84%</strong>
+                    <span>utilized</span>
+                </div>
+
+                <div class="capacity-bar">
+                    <span style="width:84%"></span>
+                </div>
+
+                <div class="capacity-stats">
+                    <div>
+                        <strong>128</strong>
+                        <span>SMEs</span>
+                    </div>
+                    <div>
+                        <strong>42</strong>
+                        <span>Active orders</span>
+                    </div>
+                    <div>
+                        <strong>17.4K</strong>
+                        <span>Units coordinated</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="cta-section">
+            <div>
+                <span class="section-tag">BUILD TOGETHER</span>
+                <h2>Your capacity could be part of something bigger.</h2>
+            </div>
+
+            <div class="cta-actions">
+                <button class="primary-button large" data-view="buyer">
+                    I'm a buyer
+                </button>
+                <button class="ghost-button large" data-view="business">
+                    I'm a business
+                </button>
+            </div>
+        </section>
+
+        <section class="app-view hidden" id="buyer-view">
+            <div class="app-header">
+                <div>
+                    <span class="section-tag">BUYER WORKSPACE</span>
+                    <h2>Create a new opportunity.</h2>
+                    <p>Tell Oikotan what you need. The network handles the coordination.</p>
+                </div>
+                <button class="close-view" data-view="home">×</button>
+            </div>
+
+            <div class="buyer-layout">
+                <form class="order-form" id="order-form">
+                    <div class="form-section">
+                        <label>Order name</label>
+                        <input type="text" id="order-name" placeholder="e.g. School Uniform Contract" required>
+                    </div>
+
+                    <div class="form-row">
+                        <div class="form-section">
+                            <label>Product category</label>
+                            <select id="order-category">
+                                <option>School Uniforms</option>
+                                <option>Corporate Apparel</option>
+                                <option>Sportswear</option>
+                                <option>Promotional Merchandise</option>
+                                <option>Home Textiles</option>
+                            </select>
+                        </div>
+
+                        <div class="form-section">
+                            <label>Quantity</label>
+                            <input type="number" id="order-quantity" value="10000" min="100" required>
+                        </div>
+                    </div>
+
+                    <div class="form-row">
+                        <div class="form-section">
+                            <label>Deadline</label>
+                            <input type="date" id="order-deadline" required>
+                        </div>
+
+                        <div class="form-section">
+                            <label>Budget per unit</label>
+                            <input type="number" id="order-budget" value="650" min="1" required>
+                        </div>
+                    </div>
+
+                    <div class="form-section">
+                        <label>Production location</label>
+                        <select id="order-location">
+                            <option>Dhaka</option>
+                            <option>Narayanganj</option>
+                            <option>Gazipur</option>
+                            <option>Savar</option>
+                            <option>Chattogram</option>
+                        </select>
+                    </div>
+
+                    <div class="form-section">
+                        <label>Requirements</label>
+                        <textarea id="order-requirements" rows="4" placeholder="Describe quality, materials, delivery requirements or special instructions."></textarea>
+                    </div>
+
+                    <button class="primary-button submit-button" type="submit">
+                        Find my production network
+                        <span>→</span>
+                    </button>
+                </form>
+
+                <div class="ai-preview">
+                    <div class="ai-label">
+                        <span></span>
+                        OIKOTAN AI
+                    </div>
+
+                    <h3>What happens next?</h3>
+
+                    <div class="ai-step">
+                        <strong>01</strong>
+                        <div>
+                            <b>Analyze your order</b>
+                            <p>Quantity, deadline, location and production requirements.</p>
+                        </div>
+                    </div>
+
+                    <div class="ai-step">
+                        <strong>02</strong>
+                        <div>
+                            <b>Search the network</b>
+                            <p>Find businesses with relevant skills and available capacity.</p>
+                        </div>
+                    </div>
+
+                    <div class="ai-step">
+                        <strong>03</strong>
+                        <div>
+                            <b>Build your coalition</b>
+                            <p>Split production into an optimized, coordinated plan.</p>
+                        </div>
+                    </div>
+
+                    <div class="ai-result" id="ai-result">
+                        <span>Estimated network capacity</span>
+                        <strong>—</strong>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="app-view hidden" id="business-view">
+            <div class="app-header">
+                <div>
+                    <span class="section-tag">BUSINESS NETWORK</span>
+                    <h2>Find work. Fill capacity. Grow.</h2>
+                    <p>Explore opportunities and join production coalitions.</p>
+                </div>
+                <button class="close-view" data-view="home">×</button>
+            </div>
+
+            <div class="business-toolbar">
+                <div class="search-box">
+                    <span>⌕</span>
+                    <input type="text" id="opportunity-search" placeholder="Search opportunities...">
+                </div>
+
+                <select id="category-filter">
+                    <option value="all">All categories</option>
+                    <option value="School Uniforms">School Uniforms</option>
+                    <option value="Corporate Apparel">Corporate Apparel</option>
+                    <option value="Sportswear">Sportswear</option>
+                    <option value="Home Textiles">Home Textiles</option>
+                </select>
+            </div>
+
+            <div class="business-content">
+                <div class="opportunity-list" id="opportunity-list"></div>
+
+                <aside class="business-profile">
+                    <div class="profile-top">
+                        <div class="profile-avatar">RB</div>
+                        <div>
+                            <strong>Rahman Apparel</strong>
+                            <span>Dhaka · Verified</span>
+                        </div>
+                    </div>
+
+                    <div class="verified-badge">✓ VERIFIED BUSINESS</div>
+
+                    <div class="profile-metric">
+                        <span>Available capacity</span>
+                        <strong id="business-capacity">1,200 units</strong>
+                    </div>
+
+                    <div class="profile-bar">
+                        <span id="business-capacity-bar"></span>
+                    </div>
+
+                    <div class="profile-grid">
+                        <div>
+                            <strong>4.8</strong>
+                            <span>Rating</span>
+                        </div>
+                        <div>
+                            <strong>37</strong>
+                            <span>Orders</span>
+                        </div>
+                        <div>
+                            <strong>96%</strong>
+                            <span>On-time</span>
+                        </div>
+                    </div>
+
+                    <button class="ghost-button full" id="update-capacity">
+                        Update my capacity
+                    </button>
+                </aside>
+            </div>
+        </section>
+
+        <section class="app-view hidden" id="dashboard-view">
+            <div class="app-header">
+                <div>
+                    <span class="section-tag">OPERATIONS CONTROL CENTER</span>
+                    <h2>Order #OK-1028</h2>
+                    <p>School Uniform Contract · 10,000 units · 12 suppliers</p>
+                </div>
+
+                <button class="close-view" data-view="home">×</button>
+            </div>
+
+            <div class="dashboard-alert" id="dashboard-alert">
+                <div class="alert-icon">!</div>
+                <div>
+                    <strong>Network operating normally</strong>
+                    <span>All assigned suppliers are currently on schedule.</span>
+                </div>
+                <span class="alert-status">STABLE</span>
+            </div>
+
+            <div class="dashboard-metrics">
+                <div>
+                    <span>ORDER PROGRESS</span>
+                    <strong id="dash-progress">62%</strong>
+                    <small>6,200 / 10,000 units</small>
+                </div>
+
+                <div>
+                    <span>DEADLINE</span>
+                    <strong>12 days</strong>
+                    <small>On schedule</small>
+                </div>
+
+                <div>
+                    <span>SUPPLIERS</span>
+                    <strong id="dash-suppliers">12</strong>
+                    <small>11 active</small>
+                </div>
+
+                <div>
+                    <span>RISK SCORE</span>
+                    <strong id="dash-risk">LOW</strong>
+                    <small>Network healthy</small>
+                </div>
+            </div>
+
+            <div class="dashboard-main">
+                <div class="production-panel">
+                    <div class="panel-heading">
+                        <div>
+                            <span class="section-tag">PRODUCTION</span>
+                            <h3>Coalition allocation</h3>
+                        </div>
+
+                        <button class="danger-button" id="simulate-disruption">
+                            Simulate supplier disruption
+                        </button>
+                    </div>
+
+                    <div class="production-total">
+                        <div>
+                            <strong id="production-count">6,200</strong>
+                            <span>units completed</span>
+                        </div>
+                        <div class="production-percent">62%</div>
+                    </div>
+
+                    <div class="production-bar">
+                        <span id="production-bar" style="width:62%"></span>
+                    </div>
+
+                    <div class="supplier-table" id="supplier-table"></div>
+                </div>
+
+                <div class="activity-panel">
+                    <div class="panel-heading">
+                        <div>
+                            <span class="section-tag">NETWORK ACTIVITY</span>
+                            <h3>Live events</h3>
+                        </div>
+                    </div>
+
+                    <div class="activity-list" id="activity-list"></div>
+                </div>
+            </div>
         </section>
 
     </main>
 
-
     <footer>
-
         <div class="footer-brand">
-
             <img src="assets/Secondary.png" alt="Oikotan">
-
             <div>
                 <strong>Oikotan</strong>
-                <p>Small businesses. One big force.</p>
+                <span>Small businesses. One big force.</span>
             </div>
-
         </div>
 
-        <p class="copyright">
-            © 2026 Oikotan. Building together.
-        </p>
+        <div class="footer-links">
+            <a href="#how-it-works">How it works</a>
+            <a href="#opportunities">Opportunities</a>
+            <a href="#network">Network</a>
+        </div>
 
+        <span>© 2026 Oikotan</span>
     </footer>
 
-
     <script src="script.js"></script>
-
 </body>
-
 </html>
